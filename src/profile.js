@@ -76,6 +76,10 @@ export const profile = {
           imageAlt: "BrickBuddy UbiComp Workshop preview",
           links: [
             {
+              label: "ACM DL",
+              url: "https://dl.acm.org/doi/10.1145/3798063.3839189",
+            },
+            {
               label: "项目介绍",
               url: "https://daisyinb612.github.io/BrickBuddy/",
             },
@@ -156,9 +160,17 @@ export const profile = {
       ],
       publicService: [
         {
+          period: "2026 · 进行中",
+          title: "CoffeeSkill",
+          authors: "马雪娇（项目负责人）",
+          subtitle: "与上海市黄浦区特殊教育职业学校合作，为有特殊教育需要的学生开展咖啡制作实训。",
+          funding: "¥16,000",
+        },
+        {
           period: "2026",
           title:
             "抖音创变者计划2026总决赛入选项目 上海松江赛区交流赛金奖&游园会之星",
+          authors: "Xuejiao Ma, Hanning Li, Ziyi Xu",
           funding: "¥30,000",
           versions: [
             {
@@ -316,6 +328,10 @@ export const profile = {
           imageAlt: "BrickBuddy UbiComp Workshop preview",
           links: [
             {
+              label: "ACM DL",
+              url: "https://dl.acm.org/doi/10.1145/3798063.3839189",
+            },
+            {
               label: "Project Page",
               url: "https://daisyinb612.github.io/BrickBuddy/",
             },
@@ -386,8 +402,16 @@ export const profile = {
       ],
       publicService: [
         {
+          period: "2026 · Ongoing",
+          title: "CoffeeSkill",
+          authors: "Xuejiao Ma (Project Leader)",
+          subtitle: "Barista training for students with special educational needs in partnership with Shanghai Huangpu District Special Education Vocational School.",
+          funding: "¥16,000",
+        },
+        {
           period: "2026",
           title: "2026 Douyin Hackathon Finalist Projects",
+          authors: "Xuejiao Ma, Hanning Li, Ziyi Xu",
           funding: "¥30,000",
           versions: [
             {

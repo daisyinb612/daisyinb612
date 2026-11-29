@@ -12,7 +12,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { profile } from "./profile.js?v=20260829-advisor-details";
+import { profile } from "./profile.js?v=20261103-restored";
 
 const html = htm.bind(React.createElement);
 const avatarImage = new URL("../assets/profile-avatar.jpg", import.meta.url).href;
@@ -276,6 +276,10 @@ function FeaturedWork({ items, phone, t }) {
       <${View} style=${[styles.featuredGrid, phone ? styles.featuredGridPhone : null]}>
         ${toList(items)
           .slice(0, 2)
+          .concat({
+            title: "CoffeeSkill",
+            links: [{ url: "https://daisyinb612.github.io/star/" }],
+          })
           .map(
             (item) => html`<${FeaturedProjectCard} item=${item} key=${item.title} t=${t} />`,
           )}
@@ -519,6 +523,7 @@ function ProjectItem({ item, t }) {
       <${View} style=${styles.timelineItem}>
         <${View} style=${styles.timelineMain}>
           <${Text} style=${styles.itemTitle}>${item.title}</${Text}>
+          ${item.authors ? html`<${Text} style=${styles.itemSubtitle}>${item.authors}</${Text}>` : null}
           ${item.subtitle ? html`<${Text} style=${styles.itemSubtitle}>${item.subtitle}</${Text}>` : null}
           ${item.funding
             ? html`
