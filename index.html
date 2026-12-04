@@ -105,6 +105,43 @@
         transform: translateY(-2px);
       }
 
+      .cv-dialog {
+        width: min(300px, calc(100vw - 32px));
+        padding: 0;
+        color: #30383d;
+        border: 1px solid #d8ecea;
+        border-radius: 12px;
+        box-shadow: 0 14px 45px rgba(25, 49, 48, .18);
+      }
+
+      .cv-dialog::backdrop { background: rgba(23, 32, 42, .32); }
+      .cv-panel { padding: 20px; }
+      .cv-panel header { display: flex; align-items: center; justify-content: space-between; }
+      .cv-panel h2 { margin: 0; font-size: 20px; }
+      .cv-panel button {
+        width: 32px;
+        height: 32px;
+        border: 0;
+        border-radius: 6px;
+        background: transparent;
+        color: inherit;
+        cursor: pointer;
+        font-size: 22px;
+      }
+
+      .cv-options { display: flex; gap: 12px; margin-top: 16px; }
+      .cv-options a {
+        flex: 1;
+        padding: 12px 0;
+        border: 1px solid #d8ecea;
+        border-radius: 6px;
+        color: #096d68;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .cv-options a:hover, .cv-panel button:hover { background: #f1fffd; }
+
       @media (prefers-reduced-motion: reduce) {
         html {
           scroll-behavior: auto;
@@ -124,6 +161,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="./src/main.js?v=20261204-cv"></script>
+    <script type="module" src="./src/main.js?v=20261204-cv-dialog"></script>
   </body>
 </html>

@@ -12,7 +12,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { profile } from "./profile.js?v=20261204-cv";
+import { profile } from "./profile.js?v=20261204-cv-dialog";
 
 const html = htm.bind(React.createElement);
 const avatarImage = new URL("../assets/profile-avatar.jpg", import.meta.url).href;
@@ -93,6 +93,37 @@ function IconLink({ label, source, url }) {
   `;
 }
 
+function CvMenu() {
+  const dialogRef = React.useRef(null);
+  const close = () => dialogRef.current.close();
+
+  return html`
+    <${React.Fragment}>
+      <${Pressable}
+        accessibilityRole="button"
+        aria-haspopup="dialog"
+        onPress=${() => dialogRef.current.showModal()}
+        style=${styles.navItem}
+      >
+        <${Text} style=${styles.navLink}>CV</${Text}>
+      </${Pressable}>
+      <dialog ref=${dialogRef} className="cv-dialog" aria-labelledby="cv-title"
+        onClick=${(event) => { if (event.target === event.currentTarget) close(); }}>
+        <div className="cv-panel">
+          <header>
+            <h2 id="cv-title">CV</h2>
+            <button type="button" aria-label="Close" onClick=${close}>×</button>
+          </header>
+          <div className="cv-options">
+            <a href=${assetUrl("../assets/cv/xuejiao-ma-en.pdf")} target="_blank" rel="noopener noreferrer" onClick=${close}>English</a>
+            <a href=${assetUrl("../assets/cv/xuejiao-ma-zh.pdf")} target="_blank" rel="noopener noreferrer" onClick=${close}>Chinese</a>
+          </div>
+        </div>
+      </dialog>
+    </${React.Fragment}>
+  `;
+}
+
 function TopNav({ activeSection, compact, language, onNavigate, onToggleLanguage, t }) {
   return html`
     <${View} style=${[styles.masthead, compact ? styles.mastheadCompact : null]}>
@@ -125,6 +156,7 @@ function TopNav({ activeSection, compact, language, onNavigate, onToggleLanguage
               `;
               },
             )}
+            <${CvMenu} />
           </${View}>
           ${profile.common.showLanguageToggle
             ? html`
@@ -673,17 +705,6 @@ export function App() {
         ${toList(t.publicService).map(
           (item) => html`<${ProjectItem} key=${item.title} item=${item} t=${t} />`,
         )}
-      </${Section}>
-
-      <${Section} id="cv" title="CV" titleStyle=${styles.stageTitle}>
-        <${View} style=${styles.socialIconRow}>
-          <a href=${assetUrl("../assets/cv/xuejiao-ma-zh.pdf")} target="_blank" rel="noopener noreferrer">
-            <${Text} style=${styles.inlineLink}>中文简历</${Text}>
-          </a>
-          <a href=${assetUrl("../assets/cv/xuejiao-ma-en.pdf")} target="_blank" rel="noopener noreferrer">
-            <${Text} style=${styles.inlineLink}>English CV</${Text}>
-          </a>
-        </${View}>
       </${Section}>
     </${View}>
   `;

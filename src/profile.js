@@ -25,7 +25,6 @@ export const profile = {
         { id: "experience", label: "实习经历" },
         { id: "education", label: "教育经历" },
         { id: "publicService", label: "奖项" },
-        { id: "cv", label: "CV" },
       ],
       headings: {
         about: "关于我",
@@ -279,7 +278,6 @@ export const profile = {
         { id: "experience", label: "Internship" },
         { id: "education", label: "Education" },
         { id: "publicService", label: "Awards" },
-        { id: "cv", label: "CV" },
       ],
       headings: {
         about: "About",
