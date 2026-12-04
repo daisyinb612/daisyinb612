@@ -291,7 +291,7 @@ export const profile = {
       expandImageLabel: "Enlarge image",
       closeImageLabel: "Close image",
       bio:
-        "Hi, I am **Xuejiao Ma**(马雪娇，aka Daisy Ma), an incoming Ph.D. student in **Computer Science and Technology** at East China Normal University, advised by [Prof. Bo Jiang](https://faculty.ecnu.edu.cn/_s8/jb2/main.psp) at the SAIL Lab.\n\nMy research focuses on **Human–Agent Collaboration** and **AI for Education**, particularly in the context of **informal learning**. I hope to continue exploring and developing AI-native products while investigating how agents can become more effective and controllable collaborators in everyday life and learning.",
+        "Hi, I am **Xuejiao Ma**(马雪娇，aka Daisy Ma), a first-year Ph.D. student in **Computer Science and Technology** at East China Normal University, advised by [Prof. Bo Jiang](https://faculty.ecnu.edu.cn/_s8/jb2/main.psp) at the SAIL Lab.\n\nMy research focuses on **Human–Agent Collaboration** and **AI for Education**, particularly in the context of **informal learning**. I hope to continue exploring and developing AI-native products while investigating how agents can become more effective and controllable collaborators in everyday life and learning.",
       interests: [
         "Human-Agent Interaction",
         "Agent Support for Informal Learning",
