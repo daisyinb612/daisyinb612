@@ -1,6 +1,6 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import { App } from "./App.js?v=20261129-projects";
+import { App } from "./App.js?v=20261204-cv";
 
 const rootElement = document.getElementById("root");
 const root = createRoot(rootElement);

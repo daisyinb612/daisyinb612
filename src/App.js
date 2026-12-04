@@ -12,7 +12,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { profile } from "./profile.js?v=20261129-projects";
+import { profile } from "./profile.js?v=20261204-cv";
 
 const html = htm.bind(React.createElement);
 const avatarImage = new URL("../assets/profile-avatar.jpg", import.meta.url).href;
@@ -674,6 +674,17 @@ export function App() {
           (item) => html`<${ProjectItem} key=${item.title} item=${item} t=${t} />`,
         )}
       </${Section}>
+
+      <${Section} id="cv" title="CV" titleStyle=${styles.stageTitle}>
+        <${View} style=${styles.socialIconRow}>
+          <a href=${assetUrl("../assets/cv/xuejiao-ma-zh.pdf")} target="_blank" rel="noopener noreferrer">
+            <${Text} style=${styles.inlineLink}>中文简历</${Text}>
+          </a>
+          <a href=${assetUrl("../assets/cv/xuejiao-ma-en.pdf")} target="_blank" rel="noopener noreferrer">
+            <${Text} style=${styles.inlineLink}>English CV</${Text}>
+          </a>
+        </${View}>
+      </${Section}>
     </${View}>
   `;
 
@@ -769,8 +780,8 @@ const styles = StyleSheet.create({
   },
   navLinksCompact: {
     width: "100%",
-    flexWrap: "wrap",
-    gap: 12,
+    overflowX: "auto",
+    gap: 4,
   },
   navLink: {
     color: colors.lightText,
