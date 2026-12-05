@@ -25,6 +25,7 @@ export const profile = {
         { id: "experience", label: "实习经历" },
         { id: "education", label: "教育经历" },
         { id: "publicService", label: "奖项" },
+        { id: "talk", label: "报告" },
       ],
       headings: {
         about: "关于我",
@@ -32,8 +33,17 @@ export const profile = {
         publications: "论文",
         experience: "实习经历",
         publicService: "奖项",
+        talk: "报告",
       },
       featuredHeading: "研究项目",
+      talks: [
+        {
+          title: "以评促学：多模态智能体的介入时机与支持策略",
+          venue: "华东师范大学思群堂",
+          date: "2026年12月5日",
+          slides: { label: "报告幻灯片（PDF）", path: "../assets/talks/1205PRE.pdf" },
+        },
+      ],
       openWorkLabel: "查看项目",
       expandImageLabel: "点击放大",
       closeImageLabel: "关闭大图",
@@ -278,6 +288,7 @@ export const profile = {
         { id: "experience", label: "Internship" },
         { id: "education", label: "Education" },
         { id: "publicService", label: "Awards" },
+        { id: "talk", label: "Talk" },
       ],
       headings: {
         about: "About",
@@ -285,13 +296,22 @@ export const profile = {
         publications: "Publications",
         experience: "Internship",
         publicService: "Awards",
+        talk: "Talk",
       },
       featuredHeading: "Research Projects",
+      talks: [
+        {
+          title: "Assessment for Learning: When Multimodal Agents Should Intervene and How They Can Support Learners",
+          venue: "Siqun Hall, East China Normal University",
+          date: "December 5, 2026",
+          slides: { label: "Slides (PDF)", path: "../assets/talks/1205PRE.pdf" },
+        },
+      ],
       openWorkLabel: "Open project",
       expandImageLabel: "Enlarge image",
       closeImageLabel: "Close image",
       bio:
-        "Hi, I am **Xuejiao Ma**(马雪娇，aka Daisy Ma), a first-year Ph.D. student in **Computer Science and Technology** at East China Normal University, advised by [Prof. Bo Jiang](https://faculty.ecnu.edu.cn/_s8/jb2/main.psp) at the SAIL Lab.\n\nMy research focuses on **Human–Agent Collaboration** and **AI for Education**, particularly in the context of **informal learning**. I hope to continue exploring and developing AI-native products while investigating how agents can become more effective and controllable collaborators in everyday life and learning.",
+        "Hi, I am **Xuejiao Ma** (马雪娇, aka Daisy Ma). I’m in the first year of my Ph.D. in **Computer Science and Technology** at East China Normal University, advised by [Prof. Bo Jiang](https://faculty.ecnu.edu.cn/_s8/jb2/main.psp) at the SAIL Lab.\n\nMy research focuses on **Human–Agent Collaboration** and **AI for Education**, particularly in the context of **informal learning**. I hope to continue exploring and developing AI-native products while investigating how agents can become more effective and controllable collaborators in everyday life and learning.",
       interests: [
         "Human-Agent Interaction",
         "Agent Support for Informal Learning",

@@ -12,7 +12,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { profile } from "./profile.js?v=20261204-cv-dialog";
+import { profile } from "./profile.js?v=20261205-talk";
 
 const html = htm.bind(React.createElement);
 const avatarImage = new URL("../assets/profile-avatar.jpg", import.meta.url).href;
@@ -705,6 +705,19 @@ export function App() {
         ${toList(t.publicService).map(
           (item) => html`<${ProjectItem} key=${item.title} item=${item} t=${t} />`,
         )}
+      </${Section}>
+      <${Section} id="talk" title=${t.headings.talk} titleStyle=${styles.stageTitle}>
+        ${t.talks.map((talk) => html`
+          <${View} key=${talk.title} style=${styles.timelineMain}>
+            <${Text} style=${styles.itemTitle}>${talk.title}</${Text}>
+            <${Text} style=${styles.itemSubtitle}>${talk.date} · ${talk.venue}</${Text}>
+            ${talk.slides && html`
+              <a href=${assetUrl(talk.slides.path)} target="_blank" rel="noopener noreferrer">
+                <${Text} style=${styles.inlineLink}>${talk.slides.label}</${Text}>
+              </a>
+            `}
+          </${View}>
+        `)}
       </${Section}>
     </${View}>
   `;
