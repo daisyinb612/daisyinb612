@@ -12,7 +12,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { profile } from "./profile.js?v=20261205-talk";
+import { profile } from "./profile.js?v=20261205-talk-list";
 
 const html = htm.bind(React.createElement);
 const avatarImage = new URL("../assets/profile-avatar.jpg", import.meta.url).href;
@@ -707,17 +707,16 @@ export function App() {
         )}
       </${Section}>
       <${Section} id="talk" title=${t.headings.talk} titleStyle=${styles.stageTitle}>
-        ${t.talks.map((talk) => html`
-          <${View} key=${talk.title} style=${styles.timelineMain}>
-            <${Text} style=${styles.itemTitle}>${talk.title}</${Text}>
-            <${Text} style=${styles.itemSubtitle}>${talk.date} · ${talk.venue}</${Text}>
-            ${talk.slides && html`
-              <a href=${assetUrl(talk.slides.path)} target="_blank" rel="noopener noreferrer">
-                <${Text} style=${styles.inlineLink}>${talk.slides.label}</${Text}>
-              </a>
-            `}
-          </${View}>
-        `)}
+        <ul className="talk-list">
+          ${t.talks.map((talk) => html`
+            <li key=${talk.title}>
+              <time dateTime=${talk.date} title=${talk.date}>${talk.date.slice(0, 7).replace("-", ".")}</time>
+              ${" Talk@"}<a href=${talk.venueUrl} target="_blank" rel="noopener noreferrer">${talk.venue}</a>
+              ${talk.host ? " " + talk.host : ""}, [<em>${talk.title}</em>]
+              ${talk.slides && html` <a href=${assetUrl(talk.slides.path)} target="_blank" rel="noopener noreferrer">${talk.slides.label}</a>`}
+            </li>
+          `)}
+        </ul>
       </${Section}>
     </${View}>
   `;
