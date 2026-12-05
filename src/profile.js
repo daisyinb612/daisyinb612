@@ -176,6 +176,7 @@ export const profile = {
           title: "CoffeeSkill",
           authors: "马雪娇（项目负责人）",
           subtitle: "与上海市黄浦区特殊教育职业学校合作，为有特殊教育需要的学生开展咖啡制作实训。",
+          funding: "¥160,000",
         },
         {
           period: "2026",
@@ -429,6 +430,7 @@ export const profile = {
           title: "CoffeeSkill",
           authors: "Xuejiao Ma (Project Leader)",
           subtitle: "Barista training for students with special educational needs in partnership with Shanghai Huangpu District Special Education Vocational School.",
+          funding: "¥160,000",
         },
         {
           period: "2026",
